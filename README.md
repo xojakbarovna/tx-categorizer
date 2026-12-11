@@ -2,6 +2,8 @@
 
 ![CI](https://github.com/xojakbarovna/tx-categorizer/actions/workflows/ci.yml/badge.svg)
 
+**Live demo:** [https://tx-categorizer-yfy7kvozvggxwyc9uemtqr.streamlit.app/](https://tx-categorizer-yfy7kvozvggxwyc9uemtqr.streamlit.app/)
+
 A command-line tool that reads a messy bank statement, masks card numbers, phones and emails, sorts every payment into a category, stores it in SQLite and answers spending questions with SQL. No paid API, no cloud, no GPU.
 
 ## Example run
@@ -79,7 +81,7 @@ utilities        0     4    0     0      1    11
 
 ## Live demo
 
-`demo/streamlit_app.py` is a small web page: type one payment and watch it go raw → masked → cleaned → rules vs model (with the model's confidence per category), or upload a whole statement CSV and get a table plus spending by category.
+[Open the demo](https://tx-categorizer-yfy7kvozvggxwyc9uemtqr.streamlit.app/). `demo/streamlit_app.py` is a small web page: type one payment and watch it go raw → masked → cleaned → rules vs model (with the model's confidence per category), or upload a whole statement CSV and get a table plus spending by category.
 
 ```bash
 pip install -r demo/requirements.txt
